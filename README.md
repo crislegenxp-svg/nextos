@@ -1,7 +1,7 @@
 # NextOS
 
-A Linux desktop made to feel familiar if you come from Windows. **It is a beta.**
-Una distribución Linux pensada para quien viene de Windows. **Es una beta.**
+A Linux desktop made to feel familiar if you come from Windows.
+Una distribución Linux pensada para quien viene de Windows.
 
 **[Download / Descargar](../../releases/latest)**
 
@@ -20,7 +20,8 @@ Antes de instalar debes saber que:
 - Hay que desactivar Secure Boot, y el ordenador tiene que arrancar en modo UEFI.
 - Hasta ahora se ha probado en máquinas virtuales. El wifi, el sonido, la suspensión y las tarjetas
   gráficas de cada ordenador pueden fallar.
-- No trae el controlador de NVIDIA ni el códec H.264.
+- No trae puestos el controlador de NVIDIA ni el códec H.264: se instalan después desde el menú. El de NVIDIA
+  está en pruebas; todavía no se ha comprobado con una tarjeta real.
 
 Una vez instalado, las versiones nuevas llegan solas: no hace falta volver a descargar la ISO.
 
@@ -34,7 +35,8 @@ Una vez instalado, las versiones nuevas llegan solas: no hace falta volver a des
 
 Before you install: **it erases the disk you choose**; Secure Boot must be off and the computer must start
 in UEFI mode; it has only been tested in virtual machines so far, so Wi-Fi, sound, suspend and graphics
-cards may not work on yours; the NVIDIA driver and the H.264 codec are not included.
+cards may not work on yours; the NVIDIA driver (experimental, not
+yet tried on a real card) and the H.264 codec are installed afterwards from the menu.
 New versions arrive by themselves once it is installed.
 
 ## Signature
