@@ -1,5 +1,15 @@
 # Cambios
 
+## 1.8.2 (2026-12-27)
+
+- Nexty: en los paseos hay gente que a veces saluda, y puestos y tiendas donde comprarle comida con las monedas del juego. Cada tienda tiene sus precios.
+- Paseos en compañía: si quieres, ves a otras personas con sus perros. Eliges un nombre de usuario único y se habla solo con frases y gestos ya escritos. Puedes bloquear y reportar, apagarlo o borrar tu usuario en los Ajustes de Nexty. Sin conexión, sales en solitario.
+- Ponle a tu perro el nombre que quieras: al empezar o en los Ajustes de Nexty.
+- Los charcos mojan de verdad: tu perro vuelve goteando y sigue mojado hasta que lo secas.
+- Baño interactivo por 10 monedas: echas agua, enjabonas, aclaras y secas con toalla o secador. La limpieza básica sigue siendo gratis.
+- Si dejas el ratón quieto un buen rato, Nexty juega con tu cursor.
+- Los bancos, farolas y demás objetos de la calle ya no tapan puertas ni pasos de peatones.
+
 ## 1.8.1 (2026-12-27)
 
 - El escritorio Windows 10 en Ajustes > Escritorios: Inicio a la izquierda con la lista de programas y mosaicos, cuadro de búsqueda en la barra, ventanas de esquinas rectas, centro de actividades y su propio fondo, iconos y sonidos, todos originales.

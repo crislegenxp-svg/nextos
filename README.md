@@ -139,7 +139,8 @@ Los dos últimos están hechos con KDE Plasma e imitan el aspecto de Windows, co
 
 Un perro robot que vive en el escritorio. Es opcional: se instala desde la Tienda, en «Para jugar».
 
-- Le das de comer, lo bañas, juegas con él y lo sacas de paseo en 3D por el barrio.
+- Le pones nombre, le das de comer, lo bañas, juegas con él y lo sacas de paseo en 3D por el barrio, con gente que saluda y puestos de comida.
+- Si quieres, en los paseos ves a otras personas con sus perros. Se habla solo con frases y gestos ya escritos, y se puede bloquear y reportar. El servidor es gratuito y nuevo: si falla, sales en solitario.
 - Tiene una casa que se decora, con más de cien muebles y aparatos, minijuegos y cocina.
 - Todo se paga con monedas del juego. No hay compras con dinero de verdad.
 - Puede charlar contigo con un modelo que funciona en tu ordenador, si decides descargarlo.
@@ -161,13 +162,21 @@ Un perro robot que vive en el escritorio. Es opcional: se instala desde la Tiend
 
 Esto **todavía no está disponible**:
 
-- Paseos de Nexty con gente por la calle, puestos de comida, baño interactivo y nombre propio para tu perro.
-- Paseos de Nexty con otros jugadores.
 - Más zonas para pasear.
 
 ## Historial de cambios
 
 Todo está en [CHANGELOG.md](CHANGELOG.md). Lo último:
+
+### 1.8.2 (2026-12-27)
+
+- Nexty: en los paseos hay gente que a veces saluda, y puestos y tiendas donde comprarle comida con las monedas del juego. Cada tienda tiene sus precios.
+- Paseos en compañía: si quieres, ves a otras personas con sus perros. Eliges un nombre de usuario único y se habla solo con frases y gestos ya escritos. Puedes bloquear y reportar, apagarlo o borrar tu usuario en los Ajustes de Nexty. Sin conexión, sales en solitario.
+- Ponle a tu perro el nombre que quieras: al empezar o en los Ajustes de Nexty.
+- Los charcos mojan de verdad: tu perro vuelve goteando y sigue mojado hasta que lo secas.
+- Baño interactivo por 10 monedas: echas agua, enjabonas, aclaras y secas con toalla o secador. La limpieza básica sigue siendo gratis.
+- Si dejas el ratón quieto un buen rato, Nexty juega con tu cursor.
+- Los bancos, farolas y demás objetos de la calle ya no tapan puertas ni pasos de peatones.
 
 ### 1.8.1 (2026-12-27)
 
@@ -176,16 +185,6 @@ Todo está en [CHANGELOG.md](CHANGELOG.md). Lo último:
 - Si ya tienes el de Windows 11, el de Windows 10 pesa muy poco: comparten casi todo.
 - En Windows 11, los textos salen con su letra; en la 1.8.0 salía otra.
 - En los dos, Win+A abre siempre los ajustes rápidos; a veces no respondía.
-
-### 1.8.0 (2026-12-27)
-
-- Ajustes > Escritorios: elige entre el escritorio de NextOS, el de siempre, y otro hecho con KDE Plasma que se parece a Windows 11. Se cambia cuando quieras, también desde la pantalla de acceso, y tus archivos son los mismos.
-- El escritorio Windows 11 no viene instalado: al pedirlo, NextOS dice cuánto hay que descargar, enseña el progreso y deja cancelar o reintentar. Se puede quitar después sin perder nada.
-- Trae barra centrada, Inicio con programas anclados, búsqueda, ajustes rápidos, calendario, notificaciones, modo oscuro, ventanas que se acoplan y los atajos de siempre (Win, Win+E, Win+D, Win+Z, Win+flechas).
-- Quince programas con ese aspecto: Explorador de archivos, Configuración, Bloc de notas, Calculadora, Paint, Fotos, Reproductor multimedia, Reloj, Calendario, Cámara, Grabadora, Recortes, Terminal, Administrador de tareas y Tienda. El navegador sigue siendo el tuyo.
-- Las contraseñas guardadas, el wifi y las cuentas abiertas en tus programas son las mismas en todos los escritorios: cambiar no cierra tus sesiones.
-- Cada escritorio guarda su fondo, su barra y sus atajos, y antes de instalar nada se copia tu configuración. Los iconos, sonidos y fondos son originales de NextOS.
-- En Ajustes, el botón para elegir el cursor abría la ventana detrás del panel: ahora el panel se cierra y se ve.
 
 ## Cómo contribuir
 

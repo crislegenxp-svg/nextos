@@ -58,7 +58,7 @@ Settings > Desktops switches between the NextOS one, which comes installed, and 
 
 ## Nexty
 
-An optional robot dog for your desktop, from the store: feed it, play with it, decorate its house and take it for walks in 3D. It only uses coins of the game, never real money.
+An optional robot dog for your desktop, from the store: feed it, play with it, decorate its house and take it for walks in 3D. It only uses coins of the game, never real money. On the walks there are people who greet you and food stalls and, if you want, other people with their dogs: only written phrases and gestures, with block and report. That server is free and new; if it fails, you walk alone.
 
 ![A walk with Nexty](images/nexty-paseo.png)
 
@@ -72,7 +72,7 @@ An optional robot dog for your desktop, from the store: feed it, play with it, d
 
 ## In development
 
-**Not available yet:** people, food stalls, an interactive bath and a name of your own for the dog in Nexty; walks with other players; more places to walk.
+**Not available yet:** more places to walk with Nexty.
 
 ## Contributing
 
