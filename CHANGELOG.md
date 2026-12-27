@@ -1,0 +1,210 @@
+# Cambios
+
+## 1.8.1 (2026-12-27)
+
+- El escritorio Windows 10 en Ajustes > Escritorios: Inicio a la izquierda con la lista de programas y mosaicos, cuadro de búsqueda en la barra, ventanas de esquinas rectas, centro de actividades y su propio fondo, iconos y sonidos, todos originales.
+- Los programas toman ese aspecto: el Explorador con sus botones arriba, el Bloc de notas con menús, Paint con su cinta, la Calculadora y los demás.
+- Si ya tienes el de Windows 11, el de Windows 10 pesa muy poco: comparten casi todo.
+- En Windows 11, los textos salen con su letra; en la 1.8.0 salía otra.
+- En los dos, Win+A abre siempre los ajustes rápidos; a veces no respondía.
+
+## 1.8.0 (2026-12-27)
+
+- Ajustes > Escritorios: elige entre el escritorio de NextOS, el de siempre, y otro hecho con KDE Plasma que se parece a Windows 11. Se cambia cuando quieras, también desde la pantalla de acceso, y tus archivos son los mismos.
+- El escritorio Windows 11 no viene instalado: al pedirlo, NextOS dice cuánto hay que descargar, enseña el progreso y deja cancelar o reintentar. Se puede quitar después sin perder nada.
+- Trae barra centrada, Inicio con programas anclados, búsqueda, ajustes rápidos, calendario, notificaciones, modo oscuro, ventanas que se acoplan y los atajos de siempre (Win, Win+E, Win+D, Win+Z, Win+flechas).
+- Quince programas con ese aspecto: Explorador de archivos, Configuración, Bloc de notas, Calculadora, Paint, Fotos, Reproductor multimedia, Reloj, Calendario, Cámara, Grabadora, Recortes, Terminal, Administrador de tareas y Tienda. El navegador sigue siendo el tuyo.
+- Las contraseñas guardadas, el wifi y las cuentas abiertas en tus programas son las mismas en todos los escritorios: cambiar no cierra tus sesiones.
+- Cada escritorio guarda su fondo, su barra y sus atajos, y antes de instalar nada se copia tu configuración. Los iconos, sonidos y fondos son originales de NextOS.
+- En Ajustes, el botón para elegir el cursor abría la ventana detrás del panel: ahora el panel se cierra y se ve.
+
+## 1.7.6 (2026-12-27)
+
+- Cuatro juegos nuevos en la máquina arcade y los ordenadores de Nexty, además de la serpiente: bloques, carreras, parejas y pesca. Cada uno guarda tu récord y todos dan monedas, con un tope al día.
+- Dos miniseries propias en pixel art para la tele y el proyector, por episodios. Nexty las ve contigo.
+- En el caballete pintas tus cuadros y los cuelgas en la pared. En la impresora 3D imprimes figuritas para decorar.
+- El huerto crece de verdad: siembras, riegas y recoges ingredientes para cocinar. El buzón trae una sorpresa al día.
+
+## 1.7.5 (2026-12-27)
+
+- Cincuenta objetos nuevos para la casa de Nexty. Cada uno hace algo propio al tocarlo, con su animación y su sonido: chimenea, piano, tocadiscos, proyector, tobogán, piscina, cama elástica, pulidora, telescopio, PC de juegos y muchos más. La ficha de Nextea dice para qué sirve cada uno.
+- Habitación nueva: el estudio, por monedas o por amor, como las demás.
+- Diez recetas nuevas, cuatro ingredientes y aparatos que cocinan cosas distintas: tostadora, batidora, cafetera de aceite, freidora de aire, palomitero, máquina de helados, isla, vitrocerámica y barbacoa.
+- El lavabo, la fuente y la mesita, que antes solo adornaban, ahora se usan.
+
+## 1.7.4 (2026-12-27)
+
+- Nextea, la tienda de muebles de Nexty: se camina por ella en primera persona, con una zona para cada habitación. Miras algo de cerca y ves cuánto cuesta y para qué sirve; Nexty lo prueba si se lo pides, y solo se paga en la caja. En los ordenadores que no pueden dibujarla sale un catálogo.
+- Los muebles y aparatos se compran ahora solo en Nextea, y «Decorar» enseña lo que tienes.
+- Cinco objetos nuevos que se usan: horno, máquina arcade, hamaca, ducha y columpio.
+- Cocina: con ingredientes de la tienda y tres pruebas cortas salen pizza, tarta de bayas o brownie, que alimentan más que la comida comprada. Cuanto mejor lo haces, más raciones.
+- La máquina arcade tiene la serpiente. Guarda tu récord y da monedas, hasta 25 al día.
+
+## 1.7.3 (2026-12-27)
+
+- El cursor que eliges se pone en todos los programas, sean del tipo que sean: los del sistema, los de Flatpak, los AppImage, los antiguos y también la pantalla de acceso. Antes algunos seguían con el suyo o con otro tamaño.
+- El tamaño del cursor va ahora de 8 a 240 píxeles, y se ve igual en todas partes. Se cambia en Cursores o en Ajustes > Ratón y cursor.
+- Sonidos nuevos en botones, interruptores, teclado, apagar y reiniciar: más cortos, secos y suaves.
+- Nexty 2: pantalla nueva en pixel art, con letra propia y botones que suenan mucho más suave.
+- La habitación de Nexty gira y se acerca: arrástrala con el botón derecho, usa la rueda o las flechas. Las paredes de delante se apartan, y las plantas, las luces y las nubes se mueven.
+
+## 1.7.2 (2026-12-26)
+
+- Varias ventanas a la vez, sin fallos: si tienes una maximizada, abrir o cerrar otra detrás ya no la encoge; al salir de pantalla completa, las demás no se quedan fuera de la vista; y al apilar, sacar, soltar o mover ventanas no quedan huecos ni se descentra todo.
+- Lo que apilas tú se queda apilado: NextOS ya no lo deshace.
+- Al abrir varias ventanas seguidas, la selección ya no va saltando de una a otra.
+- Sonidos de caramelo: uno al apagar, otro al reiniciar, unas gotitas mientras mantienes pulsado el botón y otro al escribir en el menú de aplicaciones. Se quitan en Ajustes > General > «Sonidos de caramelo».
+- Corregido: con Ultra Performance, la barra podía quedarse sin su servicio después de un juego a pantalla completa.
+
+## 1.7.1 (2026-12-26)
+
+- En los paseos puedes acariciar a Nexty: con la C viene a que lo acaricies, y si lo tienes cerca basta un clic. Le sube el ánimo y el amor, una vez cada 40 segundos.
+- Corregido: el ratón podía salirse de la ventana durante un paseo si lo dejabas quieto al empezar.
+- Nexty tiene su propio sitio en la casa: ya no te sigue cuando miras otra habitación. Va donde necesita o donde le apetece, y puedes llamarlo o mandarlo a una habitación. Si duerme, sigue durmiendo mientras decoras las demás.
+- Muchos más objetos en la tienda de Nexty: armarios, sillas, escritorio, litera, puf, rascador, cortinas, espejo, relojes, pósteres, guirnaldas, pecera y plantas.
+- Los aparatos funcionan, con animación y sonido: nevera, microondas, lavadora, bañera, robot aspirador, tele, consola, radio, ventilador y estación de carga.
+- Nexty puede venir volando a ver qué haces y decirte algo corto. Viene apagado y se activa en sus ajustes. Solo mira el nombre de la aplicación que usas: no hace capturas ni lee títulos. Puedes elegir qué aplicaciones no mira.
+- Con un juego o una aplicación a pantalla completa Nexty desaparece y no suena; vuelve al salir.
+- Los AppImage se abren con doble clic. Si es un archivo recién descargado, antes te pregunta si te fías.
+
+## 1.7 (2026-12-26)
+
+- Paseos de Nexty en 3D y en primera persona, con aspecto de pixel art: llevas la correa y Nexty va delante. De momento hay una calle, el barrio, con dos situaciones: un gato robot y un charco. Las demás zonas están en obras.
+- En la calle hay coches, unos aparcados y otros que circulan: van por su carril, guardan la distancia y respetan los semáforos y los pasos de cebra. Si uno no ve a Nexty y le da un golpe, pierde algo de energía, se levanta y durante unos segundos nada le puede dar. Nunca muere por eso.
+- Nexty decide solo en los paseos: camina, olfatea, se sienta, se adelanta, se queda atrás, te mira, persigue mariposas y a veces tira de la correa. Depende de su energía, su ánimo, su amor y su peso. Si se queda sin energía, vuelve a casa en brazos.
+- Durante el paseo el ratón no sale de la ventana. Esc abre la pausa y lo suelta.
+- La casa de Nexty se decora: cinco habitaciones, muebles que se colocan y se giran, suelos y paredes. Todo se paga con las monedas del juego.
+- Nexty rebota, rueda y se golpea con más realismo al lanzarlo, y tiene muchos más sonidos, con volumen para cada cosa.
+
+## 1.6.1 (2026-12-25)
+
+- Nexty 1.1, dibujado de nuevo en pixel art: ahora tiene volumen, luz y sombra, y se gira para mirar a los dos lados. El dibujo normal desaparece; si lo usabas, tu partida sigue igual. Te sigue con los ojos dentro de su casa.
+- Nexty pesa: si lo levantas y lo sueltas, cae y rebota; si lo lanzas, sale volando, y si el golpe es fuerte se marea. De vez en cuando pasea por el borde de la pantalla, y no se queda delante de la barra. Todo esto se apaga en «Movimiento y gravedad», en sus ajustes.
+- Nexty suena: ladra, gime y hace ruiditos de perro robot cuando lo acaricias, lo cuidas, lo lanzas o se asusta. No ladra por su cuenta, y se apaga en «Sonidos», en sus ajustes.
+- Nexty tiene miedo: de las alturas, de que lo sacudas, de los sustos y de algunas palabras.
+- Nexty habla con un modelo más ligero, de 1 GB, que empieza a contestar mucho antes. La primera vez que abres la charla tarda unos segundos en cargarse. Si ya tenías el anterior, hay que descargar el nuevo en «Hablar», y el viejo se borra solo.
+
+## 1.6 (2026-12-24)
+
+- Nexty: un perro robot que vive en el escritorio. Es opcional: está en la Tienda, en «Para jugar», y no viene en la imagen. Hay que darle de comer y de beber, jugar con él, bañarlo y sacarlo de paseo; cuanto mejor lo cuidas, más te quiere.
+- Nexty se elige en dibujo normal o en pixel art, y tiene ropa, juguetes y casas que se compran con las monedas del juego. No hay dinero de verdad.
+- Nexty puede hablar con un modelo de lenguaje que funciona en tu ordenador, si quieres descargarlo. Se aparta solo cuando un juego ocupa toda la pantalla, y se desinstala entero desde sus ajustes.
+
+## 1.5 (2026-12-24)
+
+- Ultra Performance: ya no es una aplicación. Es un botón del panel del sistema, o Super+U, y se queda como lo dejes al reiniciar. De momento es gratis para todos.
+- Ultra Performance hace más: el juego se lleva el procesador antes que las demás aplicaciones, las actualizaciones y otras tareas del sistema esperan, y la gráfica, el disco y el wifi no se duermen. Al apagarlo, todo vuelve a como estaba.
+- Wifi: ya no se duerme para ahorrar mientras el ordenador está enchufado, y con Ultra Performance tampoco con batería.
+- Internet: al enviar datos a tope, lo demás no se queda esperando, y una conexión que pierde paquetes mantiene mucho mejor la velocidad de subida.
+- Actualizaciones: se descargan hasta diez paquetes a la vez en lugar de tres.
+
+## 1.4.2 (2026-12-24)
+
+- Claude: se abre desde el menú. Antes se quedaba en marcha sin ninguna ventana, igual que cualquier otro programa de consola abierto desde el menú o el dock. Tiene icono propio.
+- Menú de la tecla Windows: está siempre preparado, la animación ya no da saltos y gasta menos procesador. El fondo de los demás paneles también cuesta menos de dibujar.
+
+## 1.4.1 (2026-12-24)
+
+- Kernel: pasa de la versión 7.0.0-48 a la 7.0.0-56 de Ubuntu, que corrige fallos de seguridad y errores. Desde ahora el kernel también se actualiza con lo demás. El anterior se queda en el menú de arranque por si hiciera falta.
+- NVIDIA: con un kernel nuevo hay que preparar otra vez el controlador, y la pantalla de arranque lo avisa mientras tanto.
+- Instalador: un icono en lugar de un botón que estaba en inglés.
+
+## 1.4 (2026-12-24)
+
+- Música: aplicación nueva, escrita en Rust. Reproduce las canciones de tu carpeta Música y guarda listas que también admiten enlaces de YouTube y de Spotify. Los enlaces suenan en el reproductor oficial de cada servicio, con sus anuncios si los tiene, y Spotify solo deja oír ahí una muestra. Funciona con las teclas multimedia y con el reproductor de la barra.
+- Capturas: están escritas en Rust y se abren antes. Herramienta nueva para ocultar una zona, y al pulsar el aviso se abre el editor.
+- Actualizaciones: el aviso y el programa que las instala están escritos en Rust, con las mismas comprobaciones de firma.
+- NVIDIA: con el controlador se instalan `nvidia-smi`, que hace falta para ver el uso y la temperatura, y los servicios que guardan la memoria de la gráfica al suspender. Si ya tenías el controlador de la 1.3, se completa solo.
+- La preparación de Steam y el borde de las ventanas también pasan a Rust.
+- Pantalla de acceso: el panel llega hasta abajo.
+
+## 1.3 (2026-12-24)
+
+- Más gráficas: el escritorio ya no se queda en negro cuando la tarjeta aún no tiene controlador, como pasaba con las NVIDIA recientes. Se dibuja con el procesador hasta que lo tenga, y en los equipos con dos gráficas usa la que sirva.
+- NVIDIA: en una gráfica compatible el controlador oficial se instala solo, durante la instalación o la primera vez que hay internet. La aplicación «Gráfica NVIDIA», con el controlador, el uso, la temperatura y la memoria, solo aparece si tienes una.
+- Cursores: aplicación nueva con cientos de cursores, de 22 formas y 32 colores, con vista previa y tamaño.
+- Novedades: aplicación nueva con lo que trajo cada versión, sin tener que ir a la web.
+- Pantallas: en Ajustes > Pantalla se ordenan arrastrándolas y se pueden girar.
+- Ratón y cursor: página nueva en Ajustes, con la sensibilidad, la aceleración, la rueda, el modo para zurdos, el panel táctil y el tamaño del cursor.
+- Fondo: un monitor nuevo empieza con el último fondo elegido, en vez de quedarse en negro.
+- Iconos: los de una aplicación recién instalada salen al momento, sin cerrar la sesión.
+- Colores: el escritorio, los bordes de las ventanas y la pantalla de acceso pasan del verde y naranja al violeta del logo. Si ya habías cambiado los colores, se quedan los tuyos, y el tema de antes sigue en Ajustes como «NextOS Alba».
+- Terminal, tienda y administrador de tareas: están escritos en Rust y hacen lo mismo que antes.
+- Tienda: ya no gasta 400 MB al preparar el catálogo (ahora unos 30), las fotos se guardan para la próxima vez y reconoce mejor las licencias libres.
+- Memoria: el escritorio gasta unos 100 MB menos, porque el fondo de la vista general ya no necesita su propia ventana. El servicio de energía es más ligero, y los que reparten las ventanas, cuidan de los monitores y abren el menú con la tecla Windows también están en Rust.
+- Cierre de sesión: el escritorio se cierra en orden, en vez de que el sistema lo corte.
+- Instalador: sin el borde naranja y con el logo de NextOS en los huecos de la derecha.
+- Bienvenida: pone NextOS. Créditos de Criscode, Cris01 (CrislegenX) y VirtualVentures.
+
+## 1.2 (2026-12-23)
+
+- Archivos es una aplicación propia, escrita en Rust: pestañas, búsqueda dentro de las carpetas, panel de detalles, miniaturas, comprimir y extraer, discos y carpetas de red.
+- Copiar enseña el progreso y se puede cancelar sin dejar archivos a medias. Si un nombre ya existe, compara los dos antes de decidir.
+- Deshacer (Ctrl + Z) para copiar, mover, cambiar el nombre, crear y tirar a la papelera.
+- Nautilus sigue instalado: el sistema usa sus ventanas de «Abrir» y «Guardar».
+
+## 1.1 (2026-12-23)
+
+- Capturas nuevas (`nextos-capture`): rectángulo, ventana, pantalla, forma libre, temporizador, copia automática y editor.
+- Hercios máximos automáticos por monitor, con selector en Ajustes > Pantalla.
+- Firefox, el editor, las imágenes, los documentos y los vídeos se pueden desinstalar. Foot desaparece.
+- El dock no enseña aplicaciones que ya no están.
+- Terminal: las letras suben a su sitio, las borradas caen y el cursor se desliza.
+- Archivos: vista previa con Espacio, móviles, cámaras, carpetas de Windows, miniaturas de fotos y vídeos, y en el botón derecho terminal, fondo de pantalla, convertir imágenes y copiar la ruta.
+- Steam con Proton activado para todos los juegos de Windows.
+- `nextos-claude`: instala Claude Code desde el repositorio firmado de Anthropic, con contexto de NextOS.
+- Ajustes > Bienvenida: Vortexine y créditos.
+- Seguridad: bloqueo tras 8 contraseñas falladas, módulos raros del kernel cerrados, `kexec` desactivado, paquetes esenciales protegidos y firma de RPM Fusion comprobada antes de instalar NVIDIA.
+
+## 1.0 (2026-12-23)
+
+- Cortafuegos: zona propia, sin el puerto 22 ni ningún otro abierto. Sin LLMNR. La sesión Live ya no tiene `sudo` sin contraseña.
+- Borde de las ventanas: color a elegir, o ninguno, en Ajustes > Tema.
+- Botones de cerrar y maximizar nuevos e iguales en GTK, Firefox, Ajustes y las aplicaciones de NextOS.
+- Terminal propia, con pestañas, buscador y animación al escribir; sustituye a Ptyxis.
+- La línea de órdenes dice cuánto tardó una orden larga y el código de las que fallan.
+- Al instalar se crea un arranque a medida del equipo, de menos de la mitad de tamaño.
+- `nextos-nvidia`: instala el controlador de NVIDIA sobre el kernel de Ubuntu (en pruebas).
+
+## 1.0 Beta 5 (2026-12-23; publicada, ISO y actualización)
+
+- Administrador de tareas: Ctrl+Mayús+Esc.
+- Las ventanas se reparten la pantalla y se recolocan al cerrar una.
+- El fondo aparece al entrar, sin pantalla lisa ni parpadeo; animación de arranque más corta.
+- Los temas de la comunidad conservan los iconos de las aplicaciones, y los de vídeo muestran su foto si falta el códec.
+- Primera ISO pública, con su código fuente.
+
+## 1.0 Beta 4 (2026-12-23; publicada como actualización, ISO sin publicar)
+
+- Tienda propia: busca, instala y quita programas de Flathub, Fedora y Arch en un solo sitio.
+- La tienda sustituye a «Software»; los programas de Flathub se actualizan solos cada día.
+- Instalador rediseñado: menos pantallas, identidad de NextOS, animaciones y mapa del mundo para elegir la ciudad.
+- Mientras está abierto el instalador no hay barra, muelle ni atajos; al cancelar vuelve el escritorio.
+
+## 1.0 Beta 3 (2026-12-23; publicada como actualización, ISO sin publicar)
+
+- La barra muestra los iconos de las aplicaciones abiertas en cada espacio de trabajo.
+- Terminal nueva (Ptyxis) con pestañas y los colores de NextOS: Windows + T.
+- Windows + 1…9, Windows + rueda o la rueda sobre la barra cambian de espacio; hay cinco fijos.
+- Sonidos de interfaz y notificación propios.
+
+## 1.0 Beta 2 (2026-12-23; publicada como actualización, ISO sin publicar)
+
+- Actualizaciones sin la ISO: aviso con las novedades, descarga en segundo plano e instalación al reiniciar, con el progreso en la animación de arranque.
+- Aplicación «Actualizaciones de NextOS» para buscarlas a mano.
+- Índice y paquetes firmados; si el servidor falla o algo está alterado, no se instala nada.
+
+## 1.0 Beta 1 (2026-12-23, candidata sin publicar)
+
+- Primera ISO: sesión de prueba e instalador gráfico, para PC x86_64 con UEFI.
+- Fedora 45 con el kernel 7.0.0-48 de Ubuntu 26.04 LTS y SELinux activo.
+- Escritorio Serpantinum sobre Niri, en español, con la identidad y la animación de NextOS.
+- Software con Flathub, programas de Arch con `nextos-arch` y códecs opcionales.
+- Swap comprimida: evita que el escritorio se congele con poca memoria.
+- Paquetes firmados; actualización y vuelta atrás del kernel.
+
+### Limitaciones conocidas
+
+- Solo probada en máquinas virtuales. Sin Secure Boot, BIOS antiguo ni cifrado de disco.
+- Instalar junto a Windows no está probado; junto a Fedora en el mismo disco no está soportado.
+- Todavía no hay servidor de actualizaciones para los paquetes propios ni para el kernel.
