@@ -1,5 +1,14 @@
 # Cambios
 
+## 1.8.4 (2026-12-30)
+
+- Windows 11, barra de tareas: ordenas los iconos arrastrándolos, estén anclados o no. La flecha abre un panel con los iconos ocultos, y al lado sale el idioma del teclado.
+- Windows 11, Papelera: dibujo nuevo, más ancho, que cambia cuando tiene algo dentro.
+- Explorador de archivos de Windows 11: seleccionas varios archivos arrastrando el cursor, también desde el espacio vacío.
+- «Este equipo» enseña cada disco con su nombre y su letra.
+- Nexty en pantalla completa, con su botón o con F11. Se sale con F11 o Esc.
+- Corregido: al pasar del escritorio de NextOS al de Windows 11, el botón de Inicio podía salir con otro icono y el tema oscuro no llegaba a todas partes.
+
 ## 1.8.3 (2026-12-30)
 
 - El escritorio Windows 11 se parece mucho más: menú Inicio con categorías, barra de tareas con miniaturas y vista de tareas, búsqueda, ajustes rápidos, notificaciones y menú del botón derecho nuevos.

@@ -168,6 +168,15 @@ Esto **todavía no está disponible**:
 
 Todo está en [CHANGELOG.md](CHANGELOG.md). Lo último:
 
+### 1.8.4 (2026-12-30)
+
+- Windows 11, barra de tareas: ordenas los iconos arrastrándolos, estén anclados o no. La flecha abre un panel con los iconos ocultos, y al lado sale el idioma del teclado.
+- Windows 11, Papelera: dibujo nuevo, más ancho, que cambia cuando tiene algo dentro.
+- Explorador de archivos de Windows 11: seleccionas varios archivos arrastrando el cursor, también desde el espacio vacío.
+- «Este equipo» enseña cada disco con su nombre y su letra.
+- Nexty en pantalla completa, con su botón o con F11. Se sale con F11 o Esc.
+- Corregido: al pasar del escritorio de NextOS al de Windows 11, el botón de Inicio podía salir con otro icono y el tema oscuro no llegaba a todas partes.
+
 ### 1.8.3 (2026-12-30)
 
 - El escritorio Windows 11 se parece mucho más: menú Inicio con categorías, barra de tareas con miniaturas y vista de tareas, búsqueda, ajustes rápidos, notificaciones y menú del botón derecho nuevos.
@@ -179,16 +188,6 @@ Todo está en [CHANGELOG.md](CHANGELOG.md). Lo último:
 - Las personas tienen cara nueva, la cámara va a la altura de los ojos, tu perro te imita, y con la G eliges frases, siete de ellas nuevas.
 - Corregido: en Nexty se podían ganar monedas sin límite durmiendo, jugando o deshaciendo una venta. Dormir ahora da monedas solo si tiene sueño, y como mucho una vez cada cuatro horas.
 - Corregido: la aplicación Novedades no enseñaba los cambios de la 1.8.2 a quien actualizaba.
-
-### 1.8.2 (2026-12-27)
-
-- Nexty: en los paseos hay gente que a veces saluda, y puestos y tiendas donde comprarle comida con las monedas del juego. Cada tienda tiene sus precios.
-- Paseos en compañía: si quieres, ves a otras personas con sus perros. Eliges un nombre de usuario único y se habla solo con frases y gestos ya escritos. Puedes bloquear y reportar, apagarlo o borrar tu usuario en los Ajustes de Nexty. Sin conexión, sales en solitario.
-- Ponle a tu perro el nombre que quieras: al empezar o en los Ajustes de Nexty.
-- Los charcos mojan de verdad: tu perro vuelve goteando y sigue mojado hasta que lo secas.
-- Baño interactivo por 10 monedas: echas agua, enjabonas, aclaras y secas con toalla o secador. La limpieza básica sigue siendo gratis.
-- Si dejas el ratón quieto un buen rato, Nexty juega con tu cursor.
-- Los bancos, farolas y demás objetos de la calle ya no tapan puertas ni pasos de peatones.
 
 ## Cómo contribuir
 
