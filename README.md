@@ -140,8 +140,8 @@ Los dos últimos están hechos con KDE Plasma e imitan el aspecto de Windows, co
 Un perro robot que vive en el escritorio. Es opcional: se instala desde la Tienda, en «Para jugar».
 
 - Le pones nombre, le das de comer, lo bañas, juegas con él y lo sacas de paseo en 3D por el barrio, con gente que saluda y tiendas en las que se entra a comprar comida.
-- Si quieres, en los paseos ves a otras personas con sus perros. Se habla solo con frases y gestos ya escritos, os podéis regalar comida, y se puede bloquear y reportar. El servidor es gratuito y nuevo: si falla, sales en solitario.
-- Tiene una casa que se decora, con más de cien muebles y aparatos, minijuegos y cocina.
+- Si quieres, en los paseos y en la tienda de muebles ves a otras personas con sus perros, y con un código visitáis vuestras casas. Se habla solo con frases y gestos ya escritos, os podéis regalar comida y monedas del juego, y se puede bloquear y reportar. El servidor es gratuito y nuevo: si falla, sales en solitario.
+- Tiene una casa que se decora, se amplía y se recorre en primera persona, con más de cien muebles y aparatos, minijuegos y cocina.
 - Todo se paga con monedas del juego. No hay compras con dinero de verdad.
 - Puede charlar contigo con un modelo que funciona en tu ordenador, si decides descargarlo.
 
@@ -168,6 +168,16 @@ Esto **todavía no está disponible**:
 
 Todo está en [CHANGELOG.md](CHANGELOG.md). Lo último:
 
+### 1.8.5 (2026-12-30)
+
+- Nexty, Nextea: la tienda es más grande, con tres pasillos, flechas en el suelo y seis habitaciones completas que compras enteras o pieza a pieza. Se paga en la caja de la salida, y sin pagar no se sale.
+- Nexty, comida: 16 comidas y bebidas nuevas, cada una con su precio y su efecto.
+- Nexty, tu casa: en Decorar, las flechas «+» amplían las habitaciones. Con «Entrar en casa» la recorres en primera persona.
+- Nexty, visitas: creas un código para enseñar tu casa, y con el de otra persona visitas la suya. Quien visita mira y juega, pero no cambia nada. Puedes cambiar el código, anularlo o expulsar a alguien.
+- Nexty, en compañía: en Nextea también ves a otras personas con sus perros. Con Tab sale la lista de quién hay.
+- Nexty, dar monedas: con la M se las das a otra persona, con aviso a las dos, historial y un límite de 500 al día.
+- Nexty, frases: al mantener la G sale un sol con las frases en sus rayos, y la rueda del ratón cambia de sección.
+
 ### 1.8.4 (2026-12-30)
 
 - Windows 11, barra de tareas: ordenas los iconos arrastrándolos, estén anclados o no. La flecha abre un panel con los iconos ocultos, y al lado sale el idioma del teclado.
@@ -176,18 +186,6 @@ Todo está en [CHANGELOG.md](CHANGELOG.md). Lo último:
 - «Este equipo» enseña cada disco con su nombre y su letra.
 - Nexty en pantalla completa, con su botón o con F11. Se sale con F11 o Esc.
 - Corregido: al pasar del escritorio de NextOS al de Windows 11, el botón de Inicio podía salir con otro icono y el tema oscuro no llegaba a todas partes.
-
-### 1.8.3 (2026-12-30)
-
-- El escritorio Windows 11 se parece mucho más: menú Inicio con categorías, barra de tareas con miniaturas y vista de tareas, búsqueda, ajustes rápidos, notificaciones y menú del botón derecho nuevos.
-- También sus programas: Configuración, Explorador de archivos, Tienda, Administrador de tareas, Terminal, Fotos, Reproductor multimedia, Calculadora, Bloc de notas con pestañas y Paint con pinceles y formas.
-- Al actualizar, la barra conserva los programas que habías anclado. El escritorio de NextOS no cambia.
-- Nexty, en los paseos: llevas objetos en la mano y los eliges en una barra de nueve huecos. Se los das a tu perro, a la gente o a otros jugadores.
-- Los puestos de la calle son ahora ocho tiendas en las que se entra, con estanterías, mostrador y dependiente.
-- La correa choca con farolas, bancos y coches, y se dobla en las esquinas. Tu perro sabe volver por donde vino.
-- Las personas tienen cara nueva, la cámara va a la altura de los ojos, tu perro te imita, y con la G eliges frases, siete de ellas nuevas.
-- Corregido: en Nexty se podían ganar monedas sin límite durmiendo, jugando o deshaciendo una venta. Dormir ahora da monedas solo si tiene sueño, y como mucho una vez cada cuatro horas.
-- Corregido: la aplicación Novedades no enseñaba los cambios de la 1.8.2 a quien actualizaba.
 
 ## Cómo contribuir
 

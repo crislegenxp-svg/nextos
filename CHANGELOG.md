@@ -1,5 +1,15 @@
 # Cambios
 
+## 1.8.5 (2026-12-30)
+
+- Nexty, Nextea: la tienda es más grande, con tres pasillos, flechas en el suelo y seis habitaciones completas que compras enteras o pieza a pieza. Se paga en la caja de la salida, y sin pagar no se sale.
+- Nexty, comida: 16 comidas y bebidas nuevas, cada una con su precio y su efecto.
+- Nexty, tu casa: en Decorar, las flechas «+» amplían las habitaciones. Con «Entrar en casa» la recorres en primera persona.
+- Nexty, visitas: creas un código para enseñar tu casa, y con el de otra persona visitas la suya. Quien visita mira y juega, pero no cambia nada. Puedes cambiar el código, anularlo o expulsar a alguien.
+- Nexty, en compañía: en Nextea también ves a otras personas con sus perros. Con Tab sale la lista de quién hay.
+- Nexty, dar monedas: con la M se las das a otra persona, con aviso a las dos, historial y un límite de 500 al día.
+- Nexty, frases: al mantener la G sale un sol con las frases en sus rayos, y la rueda del ratón cambia de sección.
+
 ## 1.8.4 (2026-12-30)
 
 - Windows 11, barra de tareas: ordenas los iconos arrastrándolos, estén anclados o no. La flecha abre un panel con los iconos ocultos, y al lado sale el idioma del teclado.
