@@ -139,8 +139,8 @@ Los dos últimos están hechos con KDE Plasma e imitan el aspecto de Windows, co
 
 Un perro robot que vive en el escritorio. Es opcional: se instala desde la Tienda, en «Para jugar».
 
-- Le pones nombre, le das de comer, lo bañas, juegas con él y lo sacas de paseo en 3D por el barrio, con gente que saluda y puestos de comida.
-- Si quieres, en los paseos ves a otras personas con sus perros. Se habla solo con frases y gestos ya escritos, y se puede bloquear y reportar. El servidor es gratuito y nuevo: si falla, sales en solitario.
+- Le pones nombre, le das de comer, lo bañas, juegas con él y lo sacas de paseo en 3D por el barrio, con gente que saluda y tiendas en las que se entra a comprar comida.
+- Si quieres, en los paseos ves a otras personas con sus perros. Se habla solo con frases y gestos ya escritos, os podéis regalar comida, y se puede bloquear y reportar. El servidor es gratuito y nuevo: si falla, sales en solitario.
 - Tiene una casa que se decora, con más de cien muebles y aparatos, minijuegos y cocina.
 - Todo se paga con monedas del juego. No hay compras con dinero de verdad.
 - Puede charlar contigo con un modelo que funciona en tu ordenador, si decides descargarlo.
@@ -168,6 +168,18 @@ Esto **todavía no está disponible**:
 
 Todo está en [CHANGELOG.md](CHANGELOG.md). Lo último:
 
+### 1.8.3 (2026-12-30)
+
+- El escritorio Windows 11 se parece mucho más: menú Inicio con categorías, barra de tareas con miniaturas y vista de tareas, búsqueda, ajustes rápidos, notificaciones y menú del botón derecho nuevos.
+- También sus programas: Configuración, Explorador de archivos, Tienda, Administrador de tareas, Terminal, Fotos, Reproductor multimedia, Calculadora, Bloc de notas con pestañas y Paint con pinceles y formas.
+- Al actualizar, la barra conserva los programas que habías anclado. El escritorio de NextOS no cambia.
+- Nexty, en los paseos: llevas objetos en la mano y los eliges en una barra de nueve huecos. Se los das a tu perro, a la gente o a otros jugadores.
+- Los puestos de la calle son ahora ocho tiendas en las que se entra, con estanterías, mostrador y dependiente.
+- La correa choca con farolas, bancos y coches, y se dobla en las esquinas. Tu perro sabe volver por donde vino.
+- Las personas tienen cara nueva, la cámara va a la altura de los ojos, tu perro te imita, y con la G eliges frases, siete de ellas nuevas.
+- Corregido: en Nexty se podían ganar monedas sin límite durmiendo, jugando o deshaciendo una venta. Dormir ahora da monedas solo si tiene sueño, y como mucho una vez cada cuatro horas.
+- Corregido: la aplicación Novedades no enseñaba los cambios de la 1.8.2 a quien actualizaba.
+
 ### 1.8.2 (2026-12-27)
 
 - Nexty: en los paseos hay gente que a veces saluda, y puestos y tiendas donde comprarle comida con las monedas del juego. Cada tienda tiene sus precios.
@@ -177,14 +189,6 @@ Todo está en [CHANGELOG.md](CHANGELOG.md). Lo último:
 - Baño interactivo por 10 monedas: echas agua, enjabonas, aclaras y secas con toalla o secador. La limpieza básica sigue siendo gratis.
 - Si dejas el ratón quieto un buen rato, Nexty juega con tu cursor.
 - Los bancos, farolas y demás objetos de la calle ya no tapan puertas ni pasos de peatones.
-
-### 1.8.1 (2026-12-27)
-
-- El escritorio Windows 10 en Ajustes > Escritorios: Inicio a la izquierda con la lista de programas y mosaicos, cuadro de búsqueda en la barra, ventanas de esquinas rectas, centro de actividades y su propio fondo, iconos y sonidos, todos originales.
-- Los programas toman ese aspecto: el Explorador con sus botones arriba, el Bloc de notas con menús, Paint con su cinta, la Calculadora y los demás.
-- Si ya tienes el de Windows 11, el de Windows 10 pesa muy poco: comparten casi todo.
-- En Windows 11, los textos salen con su letra; en la 1.8.0 salía otra.
-- En los dos, Win+A abre siempre los ajustes rápidos; a veces no respondía.
 
 ## Cómo contribuir
 

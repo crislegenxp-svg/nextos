@@ -1,5 +1,17 @@
 # Cambios
 
+## 1.8.3 (2026-12-30)
+
+- El escritorio Windows 11 se parece mucho más: menú Inicio con categorías, barra de tareas con miniaturas y vista de tareas, búsqueda, ajustes rápidos, notificaciones y menú del botón derecho nuevos.
+- También sus programas: Configuración, Explorador de archivos, Tienda, Administrador de tareas, Terminal, Fotos, Reproductor multimedia, Calculadora, Bloc de notas con pestañas y Paint con pinceles y formas.
+- Al actualizar, la barra conserva los programas que habías anclado. El escritorio de NextOS no cambia.
+- Nexty, en los paseos: llevas objetos en la mano y los eliges en una barra de nueve huecos. Se los das a tu perro, a la gente o a otros jugadores.
+- Los puestos de la calle son ahora ocho tiendas en las que se entra, con estanterías, mostrador y dependiente.
+- La correa choca con farolas, bancos y coches, y se dobla en las esquinas. Tu perro sabe volver por donde vino.
+- Las personas tienen cara nueva, la cámara va a la altura de los ojos, tu perro te imita, y con la G eliges frases, siete de ellas nuevas.
+- Corregido: en Nexty se podían ganar monedas sin límite durmiendo, jugando o deshaciendo una venta. Dormir ahora da monedas solo si tiene sueño, y como mucho una vez cada cuatro horas.
+- Corregido: la aplicación Novedades no enseñaba los cambios de la 1.8.2 a quien actualizaba.
+
 ## 1.8.2 (2026-12-27)
 
 - Nexty: en los paseos hay gente que a veces saluda, y puestos y tiendas donde comprarle comida con las monedas del juego. Cada tienda tiene sus precios.
