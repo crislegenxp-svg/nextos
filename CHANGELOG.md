@@ -1,5 +1,14 @@
 # Cambios
 
+## 1.9 (2026-12-31)
+
+- «Comprobar mi PC», aplicación nueva: mira la gráfica, la pantalla, el wifi, internet, el Bluetooth, el sonido, la suspensión, el disco, la batería, la temperatura y más. Lo explica con palabras normales, y lo que puede lo arregla con un botón.
+- Crea un informe para pedir ayuda. No lleva tu nombre, tu red ni tus archivos, y no se envía a nadie: lo lees y lo pasas tú.
+- Secure Boot: si tu placa lo tiene activado, el equipo ya no se queda parado en el menú de arranque. Desde «Comprobar mi PC» puedes hacer que acepte el kernel de NextOS sin apagarlo. El controlador de NVIDIA sigue necesitando que esté apagado.
+- La ISO también arranca con Secure Boot activado, y ocupa menos.
+- Si un kernel no se puede cargar, el equipo prueba solo con el siguiente.
+- Corregido: las aplicaciones de los escritorios Windows 10 y 11, como Calculadora o Paint, salían en el menú del escritorio de NextOS.
+
 ## 1.8.5 (2026-12-30)
 
 - Nexty, Nextea: la tienda es más grande, con tres pasillos, flechas en el suelo y seis habitaciones completas que compras enteras o pieza a pieza. Se paga en la caja de la salida, y sin pagar no se sale.

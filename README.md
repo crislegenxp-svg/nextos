@@ -37,6 +37,7 @@ Lo hacen Criscode, Cris01 (CrislegenX) y VirtualVentures. No envía datos de uso
 
 ## Características
 
+- **Comprobar mi PC:** mira qué funciona en tu equipo, lo explica con palabras normales y arregla lo que puede con un botón.
 - **Aplicaciones propias:** Tienda, Archivos, Terminal, Música, Capturas, Administrador de tareas, Cursores y Actualizaciones.
 - **Una sola tienda** para los programas de Flathub, Fedora y Arch. Los de Arch van en un contenedor, sin tocar el sistema.
 - **Juegos de Windows** con Steam y Proton, que ya queda activado. No todos funcionan, sobre todo los que llevan antitrampas.
@@ -56,14 +57,14 @@ Lo hacen Criscode, Cris01 (CrislegenX) y VirtualVentures. No envía datos de uso
 | Procesador | 64 bits (x86_64) | |
 | Memoria | 2 GB | 4 GB o más |
 | Disco | 20 GB | 40 GB o más |
-| Arranque | UEFI, con **Secure Boot desactivado** | |
+| Arranque | UEFI. Secure Boot puede estar activado, salvo con una gráfica NVIDIA | |
 | USB para instalar | 4 GB | |
 
 No funciona en ordenadores con BIOS antigua ni con procesadores ARM.
 
 ## Descarga
 
-Baja el archivo `.iso` de la [última versión](../../releases/latest). Ocupa unos 2,1 GB. Las versiones anteriores están en [Releases](../../releases).
+Baja el archivo `.iso` de la [última versión](../../releases/latest). Ocupa unos 2 GB. Las versiones anteriores están en [Releases](../../releases).
 
 Los archivos «Source code» de cada versión los crea GitHub y solo llevan esta página: no sirven para instalar.
 
@@ -100,7 +101,7 @@ La huella de la clave es `41FE 2762 E228 39F8 12A6  1E3C 47D3 5C2B 52BF 5704`.
 ### En un ordenador, con un USB
 
 1. Graba la ISO en el USB con [Fedora Media Writer](https://fedoraproject.org/workstation/download), [Rufus](https://rufus.ie) en modo DD o balenaEtcher. **Se borra lo que haya en el USB.** Copiar el archivo sin más no sirve.
-2. En la configuración del ordenador (BIOS), activa UEFI y desactiva Secure Boot.
+2. En la configuración del ordenador (BIOS), activa UEFI. Desactiva Secure Boot solo si tienes una gráfica NVIDIA.
 3. Arranca desde el USB y elige «NextOS - Probar o instalar». Si la pantalla se queda en negro, elige «Gráficos básicos».
 4. Prueba el wifi, el sonido y el brillo. Hasta aquí no se ha tocado tu disco.
 5. Abre «Instalar NextOS», elige idioma, teclado, disco y usuario, y revisa el resumen antes de confirmar.
@@ -151,7 +152,7 @@ Un perro robot que vive en el escritorio. Es opcional: se instala desde la Tiend
 
 ## Problemas conocidos
 
-- **Secure Boot** no está soportado: hay que desactivarlo.
+- **Secure Boot:** si está activado, NextOS empieza con el kernel de reserva, el de Fedora. En «Comprobar mi PC» puedes hacer que tu placa acepte el de NextOS. El controlador de NVIDIA necesita que esté desactivado.
 - **Ordenadores reales:** se ha probado sobre todo en máquinas virtuales y en muy pocos ordenadores. El wifi, el Bluetooth, la suspensión y algunas gráficas pueden fallar.
 - **NVIDIA:** el controlador oficial se instala solo cuando hay internet, pero todavía no se ha comprobado con una tarjeta real. Hasta que esté, el escritorio se dibuja con el procesador y va más lento.
 - **Instalar junto a Windows** en el mismo disco no está probado. Tampoco lo instales en un disco que ya tenga Fedora.
@@ -168,6 +169,15 @@ Esto **todavía no está disponible**:
 
 Todo está en [CHANGELOG.md](CHANGELOG.md). Lo último:
 
+### 1.9 (2026-12-31)
+
+- «Comprobar mi PC», aplicación nueva: mira la gráfica, la pantalla, el wifi, internet, el Bluetooth, el sonido, la suspensión, el disco, la batería, la temperatura y más. Lo explica con palabras normales, y lo que puede lo arregla con un botón.
+- Crea un informe para pedir ayuda. No lleva tu nombre, tu red ni tus archivos, y no se envía a nadie: lo lees y lo pasas tú.
+- Secure Boot: si tu placa lo tiene activado, el equipo ya no se queda parado en el menú de arranque. Desde «Comprobar mi PC» puedes hacer que acepte el kernel de NextOS sin apagarlo. El controlador de NVIDIA sigue necesitando que esté apagado.
+- La ISO también arranca con Secure Boot activado, y ocupa menos.
+- Si un kernel no se puede cargar, el equipo prueba solo con el siguiente.
+- Corregido: las aplicaciones de los escritorios Windows 10 y 11, como Calculadora o Paint, salían en el menú del escritorio de NextOS.
+
 ### 1.8.5 (2026-12-30)
 
 - Nexty, Nextea: la tienda es más grande, con tres pasillos, flechas en el suelo y seis habitaciones completas que compras enteras o pieza a pieza. Se paga en la caja de la salida, y sin pagar no se sale.
@@ -177,15 +187,6 @@ Todo está en [CHANGELOG.md](CHANGELOG.md). Lo último:
 - Nexty, en compañía: en Nextea también ves a otras personas con sus perros. Con Tab sale la lista de quién hay.
 - Nexty, dar monedas: con la M se las das a otra persona, con aviso a las dos, historial y un límite de 500 al día.
 - Nexty, frases: al mantener la G sale un sol con las frases en sus rayos, y la rueda del ratón cambia de sección.
-
-### 1.8.4 (2026-12-30)
-
-- Windows 11, barra de tareas: ordenas los iconos arrastrándolos, estén anclados o no. La flecha abre un panel con los iconos ocultos, y al lado sale el idioma del teclado.
-- Windows 11, Papelera: dibujo nuevo, más ancho, que cambia cuando tiene algo dentro.
-- Explorador de archivos de Windows 11: seleccionas varios archivos arrastrando el cursor, también desde el espacio vacío.
-- «Este equipo» enseña cada disco con su nombre y su letra.
-- Nexty en pantalla completa, con su botón o con F11. Se sale con F11 o Esc.
-- Corregido: al pasar del escritorio de NextOS al de Windows 11, el botón de Inicio podía salir con otro icono y el tema oscuro no llegaba a todas partes.
 
 ## Cómo contribuir
 

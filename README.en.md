@@ -16,7 +16,7 @@ Fedora Linux 45 with SELinux on, the unmodified kernel of Ubuntu 26.04 LTS (Linu
 
 ## Requirements
 
-A 64-bit (x86_64) computer with UEFI and **Secure Boot off**, 2 GB of memory (4 GB or more recommended), 20 GB of disk and a 4 GB USB stick. No legacy BIOS, no ARM.
+A 64-bit (x86_64) computer with UEFI (Secure Boot may be on, except with an NVIDIA card), 2 GB of memory (4 GB or more recommended), 20 GB of disk and a 4 GB USB stick. No legacy BIOS, no ARM.
 
 ## Verify the ISO
 
@@ -42,7 +42,7 @@ Key fingerprint: `41FE 2762 E228 39F8 12A6  1E3C 47D3 5C2B 52BF 5704`.
 > **Installing erases the disk you choose.** Back up first.
 
 1. Write the ISO to the stick with Fedora Media Writer, Rufus (DD mode) or balenaEtcher. **Everything on the stick is erased.**
-2. In the firmware settings, turn UEFI on and Secure Boot off.
+2. In the firmware settings, turn UEFI on. Turn Secure Boot off only if you have an NVIDIA card.
 3. Start from the stick and choose to try or install. If the screen stays black, choose basic graphics.
 4. Check Wi-Fi, sound and brightness, then open the installer and follow it.
 
@@ -64,7 +64,7 @@ An optional robot dog for your desktop, from the store: feed it, play with it, d
 
 ## Known problems
 
-- Secure Boot is not supported.
+- With Secure Boot on, NextOS begins with the spare kernel, that of Fedora. "Check my PC" can make your motherboard accept the one of NextOS. The NVIDIA driver needs Secure Boot off.
 - Tested mostly in virtual machines and on very few computers: Wi-Fi, Bluetooth, suspend and some graphics cards may fail.
 - The NVIDIA driver installs itself once there is internet, but has not been checked on a real card yet. Until it is there, the processor draws the desktop, which is slower.
 - Installing next to Windows on the same disk is untested. The installer cannot encrypt the disk.
