@@ -1,5 +1,17 @@
 # Cambios
 
+## 1.10 (2027-01-01)
+
+- «Programas de Windows», aplicación nueva: instala y abre archivos .exe y .msi con doble clic. Usa Wine, que traduce el programa al vuelo, sin máquina virtual. Se instala con un botón (descarga unos 480 MB y ocupa unos 3 GB). No funcionan todos: fallan los que llevan antitrampas, los controladores y los Office y Adobe recientes.
+- Windows 11, «Usar el aspecto de mi Windows…»: si tienes Windows en otro disco, copia de él las letras, los fondos, los iconos, los punteros y los sonidos, solo para tu usuario. Pide tu contraseña, y el disco de Windows solo se lee. Se deshace con un botón.
+- «Comprobar mi PC» prueba también la memoria (RAM), sin reiniciar. Una memoria que falla estropea archivos y causa cuelgues raros.
+- Kernel de reserva: cuando sale uno más nuevo, NextOS lo prueba en un arranque. Si no arranca, apaga y enciende el equipo: vuelve el de antes.
+- Nexty 2.6, misiones y medallas: tres misiones al día con premio, y 24 medallas. Están en el botón de la estrella.
+- Nexty celebra las fiestas: año nuevo, Reyes, San Valentín, carnaval, Pascua, Halloween, Navidad y su cumpleaños, cada una con un regalo. Hay dos gorros nuevos.
+- Nexty avisa si queda poca batería o poco espacio, si se va Internet o si es muy tarde. Se quita en sus ajustes.
+- Corregido: si la lista de paquetes se descargaba mal, el sistema dejaba de encontrar actualizaciones. Ahora la baja de nuevo.
+- El aviso «Sistema actualizado» se va solo a los 20 segundos.
+
 ## 1.9 (2026-12-31)
 
 - «Comprobar mi PC», aplicación nueva: mira la gráfica, la pantalla, el wifi, internet, el Bluetooth, el sonido, la suspensión, el disco, la batería, la temperatura y más. Lo explica con palabras normales, y lo que puede lo arregla con un botón.

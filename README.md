@@ -40,6 +40,7 @@ Lo hacen Criscode, Cris01 (CrislegenX) y VirtualVentures. No envía datos de uso
 - **Comprobar mi PC:** mira qué funciona en tu equipo, lo explica con palabras normales y arregla lo que puede con un botón.
 - **Aplicaciones propias:** Tienda, Archivos, Terminal, Música, Capturas, Administrador de tareas, Cursores y Actualizaciones.
 - **Una sola tienda** para los programas de Flathub, Fedora y Arch. Los de Arch van en un contenedor, sin tocar el sistema.
+- **Programas de Windows:** abre un .exe o .msi con doble clic. Funciona con Wine, sin máquina virtual, y se instala con un botón. No todos funcionan.
 - **Juegos de Windows** con Steam y Proton, que ya queda activado. No todos funcionan, sobre todo los que llevan antitrampas.
 - **Ultra Performance:** un botón que da prioridad al juego y lo deja todo como estaba al apagarlo.
 - **Tres escritorios** para elegir, con los mismos archivos.
@@ -134,7 +135,7 @@ En Ajustes > Escritorios cambias de uno a otro cuando quieras. Tus archivos, con
 | ![Escritorio de NextOS](images/escritorio.png) | ![Escritorio con aspecto de Windows 11](images/windows-11.png) | ![Escritorio con aspecto de Windows 10](images/windows-10.png) |
 | Viene instalado | Se descarga aparte | Se descarga aparte |
 
-Los dos últimos están hechos con KDE Plasma e imitan el aspecto de Windows, con iconos, fondos y sonidos propios. No llevan nada de Microsoft.
+Los dos últimos están hechos con KDE Plasma e imitan el aspecto de Windows, con iconos, fondos y sonidos propios. No llevan nada de Microsoft. Si tienes Windows en otro disco, el de Windows 11 puede usar las letras, los fondos y los iconos de tu copia.
 
 ## Nexty
 
@@ -169,6 +170,18 @@ Esto **todavía no está disponible**:
 
 Todo está en [CHANGELOG.md](CHANGELOG.md). Lo último:
 
+### 1.10 (2027-01-01)
+
+- «Programas de Windows», aplicación nueva: instala y abre archivos .exe y .msi con doble clic. Usa Wine, que traduce el programa al vuelo, sin máquina virtual. Se instala con un botón (descarga unos 480 MB y ocupa unos 3 GB). No funcionan todos: fallan los que llevan antitrampas, los controladores y los Office y Adobe recientes.
+- Windows 11, «Usar el aspecto de mi Windows…»: si tienes Windows en otro disco, copia de él las letras, los fondos, los iconos, los punteros y los sonidos, solo para tu usuario. Pide tu contraseña, y el disco de Windows solo se lee. Se deshace con un botón.
+- «Comprobar mi PC» prueba también la memoria (RAM), sin reiniciar. Una memoria que falla estropea archivos y causa cuelgues raros.
+- Kernel de reserva: cuando sale uno más nuevo, NextOS lo prueba en un arranque. Si no arranca, apaga y enciende el equipo: vuelve el de antes.
+- Nexty 2.6, misiones y medallas: tres misiones al día con premio, y 24 medallas. Están en el botón de la estrella.
+- Nexty celebra las fiestas: año nuevo, Reyes, San Valentín, carnaval, Pascua, Halloween, Navidad y su cumpleaños, cada una con un regalo. Hay dos gorros nuevos.
+- Nexty avisa si queda poca batería o poco espacio, si se va Internet o si es muy tarde. Se quita en sus ajustes.
+- Corregido: si la lista de paquetes se descargaba mal, el sistema dejaba de encontrar actualizaciones. Ahora la baja de nuevo.
+- El aviso «Sistema actualizado» se va solo a los 20 segundos.
+
 ### 1.9 (2026-12-31)
 
 - «Comprobar mi PC», aplicación nueva: mira la gráfica, la pantalla, el wifi, internet, el Bluetooth, el sonido, la suspensión, el disco, la batería, la temperatura y más. Lo explica con palabras normales, y lo que puede lo arregla con un botón.
@@ -177,16 +190,6 @@ Todo está en [CHANGELOG.md](CHANGELOG.md). Lo último:
 - La ISO también arranca con Secure Boot activado, y ocupa menos.
 - Si un kernel no se puede cargar, el equipo prueba solo con el siguiente.
 - Corregido: las aplicaciones de los escritorios Windows 10 y 11, como Calculadora o Paint, salían en el menú del escritorio de NextOS.
-
-### 1.8.5 (2026-12-30)
-
-- Nexty, Nextea: la tienda es más grande, con tres pasillos, flechas en el suelo y seis habitaciones completas que compras enteras o pieza a pieza. Se paga en la caja de la salida, y sin pagar no se sale.
-- Nexty, comida: 16 comidas y bebidas nuevas, cada una con su precio y su efecto.
-- Nexty, tu casa: en Decorar, las flechas «+» amplían las habitaciones. Con «Entrar en casa» la recorres en primera persona.
-- Nexty, visitas: creas un código para enseñar tu casa, y con el de otra persona visitas la suya. Quien visita mira y juega, pero no cambia nada. Puedes cambiar el código, anularlo o expulsar a alguien.
-- Nexty, en compañía: en Nextea también ves a otras personas con sus perros. Con Tab sale la lista de quién hay.
-- Nexty, dar monedas: con la M se las das a otra persona, con aviso a las dos, historial y un límite de 500 al día.
-- Nexty, frases: al mantener la G sale un sol con las frases en sus rayos, y la rueda del ratón cambia de sección.
 
 ## Cómo contribuir
 
