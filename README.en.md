@@ -12,7 +12,7 @@
 
 ## What it is
 
-Fedora Linux 45 with SELinux on, the unmodified kernel of Ubuntu 26.04 LTS (Linux 7.0), and a desktop built on Niri and Serpantinum with NextOS's own store, files, terminal, music, screenshots and task manager. Steam comes with Proton turned on for Windows games, though not all of them work. "Windows programs" opens .exe and .msi files with a double click: it installs Wine with one button, without a virtual machine, and not every program works. It sends no usage data.
+Fedora Linux 45 with SELinux on, the unmodified kernel of Ubuntu 26.04 LTS (Linux 7.0), and a desktop built on Niri and Serpantinum with NextOS's own store, files, terminal, music, screenshots and task manager. Steam comes with Proton turned on for Windows games, though not all of them work. "Windows programs" opens .exe, .msi and .msix files with a double click: it installs Wine with one button, without a virtual machine, and not every program works. It sends no usage data.
 
 ## Requirements
 
@@ -54,7 +54,7 @@ New versions arrive by themselves and are installed while you work, without a re
 
 ## Desktops
 
-Settings > Desktops switches between the NextOS one, which comes installed, and two made with KDE Plasma that look like [Windows 11](images/windows-11.png) and [Windows 10](images/windows-10.png), downloaded separately. Their icons, pictures and sounds are original; nothing comes from Microsoft. If you have Windows on another disk, the Windows 11 one can use the fonts, wallpapers and icons of your copy.
+Settings > Desktops switches between the NextOS one, which comes installed, and two made with KDE Plasma that look like [Windows 11](images/windows-11.png) and [Windows 10](images/windows-10.png), downloaded separately. Their icons, pictures and sounds are original; nothing comes from Microsoft. If you have Windows on another disk, the Windows 11 one can copy its taskbar, colour, fonts, wallpapers and icons.
 
 ## Nexty
 

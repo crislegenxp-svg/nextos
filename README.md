@@ -40,7 +40,7 @@ Lo hacen Criscode, Cris01 (CrislegenX) y VirtualVentures. No envía datos de uso
 - **Comprobar mi PC:** mira qué funciona en tu equipo, lo explica con palabras normales y arregla lo que puede con un botón.
 - **Aplicaciones propias:** Tienda, Archivos, Terminal, Música, Capturas, Administrador de tareas, Cursores y Actualizaciones.
 - **Una sola tienda** para los programas de Flathub, Fedora y Arch. Los de Arch van en un contenedor, sin tocar el sistema.
-- **Programas de Windows:** abre un .exe o .msi con doble clic. Funciona con Wine, sin máquina virtual, y se instala con un botón. Cada programa sale en el menú con su icono, como los demás. No todos funcionan.
+- **Programas de Windows:** abre un .exe, .msi o .msix con doble clic. Funciona con Wine, sin máquina virtual, y se instala con un botón. Cada programa sale en el menú con su icono, como los demás. No todos funcionan.
 - **Juegos de Windows** con Steam y Proton, que ya queda activado. No todos funcionan, sobre todo los que llevan antitrampas.
 - **Ultra Performance:** un botón que da prioridad al juego y lo deja todo como estaba al apagarlo.
 - **Tres escritorios** para elegir, con los mismos archivos.
@@ -135,7 +135,7 @@ En Ajustes > Escritorios cambias de uno a otro cuando quieras. Tus archivos, con
 | ![Escritorio de NextOS](images/escritorio.png) | ![Escritorio con aspecto de Windows 11](images/windows-11.png) | ![Escritorio con aspecto de Windows 10](images/windows-10.png) |
 | Viene instalado | Se descarga aparte | Se descarga aparte |
 
-Los dos últimos están hechos con KDE Plasma e imitan el aspecto de Windows, con iconos, fondos y sonidos propios. No llevan nada de Microsoft. Si tienes Windows en otro disco, el de Windows 11 puede usar las letras, los fondos y los iconos de tu copia.
+Los dos últimos están hechos con KDE Plasma e imitan el aspecto de Windows, con iconos, fondos y sonidos propios. No llevan nada de Microsoft. Si tienes Windows en otro disco, el de Windows 11 puede copiar de él la barra de tareas, el color, las letras, los fondos y los iconos.
 
 ## Nexty
 
@@ -171,6 +171,14 @@ Esto **todavía no está disponible**:
 
 Todo está en [CHANGELOG.md](CHANGELOG.md). Lo último:
 
+### 1.12 (2027-01-01)
+
+- Programas de Windows: se instalan los que vienen en el formato de la Microsoft Store (.msix, .msixbundle, .appx), que Wine no sabe instalar. También los .exe que solo descargan uno de esos paquetes, como el de Claude: antes acababan con «MSIX signature is not valid». NextOS comprueba la firma, lo instala y lo pone en el menú. Los que no están firmados por alguien conocido, o están cambiados, no se instalan. Las aplicaciones hechas solo para la Store siguen sin funcionar.
+- Corregido: muchos instaladores (como el de Antigravity) decían que su programa ya estaba abierto y no seguían.
+- Programas de Windows: al iniciar sesión con el navegador, este sabe volver al programa.
+- Corregido: algunos programas de Windows dejaban dos iconos en el escritorio.
+- Escritorio Windows 11, «Copiar la interfaz de mi Windows…»: ahora copia también la barra de tareas (su posición, los botones y lo anclado), el color y el modo claro u oscuro. Al acabar dice qué ha copiado y qué programas anclados no tienes aquí. Lo anclado en Inicio no se puede leer. Se deshace con un botón.
+
 ### 1.11 (2027-01-01)
 
 - Actualizar sin reiniciar: las actualizaciones se instalan mientras usas el ordenador. La barra, el menú y las aplicaciones nuevas aparecen al momento. Lo que usa la base del sistema (el kernel, los controladores, las bibliotecas principales) queda preparado y entra solo la próxima vez que enciendas. Nadie te obliga a reiniciar, y si quieres hacerlo ya, hay un botón. Para llegar a esta versión todavía hace falta un último reinicio.
@@ -187,18 +195,6 @@ Todo está en [CHANGELOG.md](CHANGELOG.md). Lo último:
 - Nexty 2.7, concentración: eliges 15, 25 o 50 minutos para estudiar o trabajar, y Nexty se tumba a tu lado sin molestar. Al acabar avisa y os lleváis monedas.
 - Nexty 2.7, fotos: el botón de la cámara guarda una foto de su casa en Imágenes, con su nombre y la fecha.
 - Nexty tiene tres misiones nuevas y cinco medallas más.
-
-### 1.10 (2027-01-01)
-
-- «Programas de Windows», aplicación nueva: instala y abre archivos .exe y .msi con doble clic. Usa Wine, que traduce el programa al vuelo, sin máquina virtual. Se instala con un botón (descarga unos 480 MB y ocupa unos 3 GB). No funcionan todos: fallan los que llevan antitrampas, los controladores y los Office y Adobe recientes.
-- Windows 11, «Usar el aspecto de mi Windows…»: si tienes Windows en otro disco, copia de él las letras, los fondos, los iconos, los punteros y los sonidos, solo para tu usuario. Pide tu contraseña, y el disco de Windows solo se lee. Se deshace con un botón.
-- «Comprobar mi PC» prueba también la memoria (RAM), sin reiniciar. Una memoria que falla estropea archivos y causa cuelgues raros.
-- Kernel de reserva: cuando sale uno más nuevo, NextOS lo prueba en un arranque. Si no arranca, apaga y enciende el equipo: vuelve el de antes.
-- Nexty 2.6, misiones y medallas: tres misiones al día con premio, y 24 medallas. Están en el botón de la estrella.
-- Nexty celebra las fiestas: año nuevo, Reyes, San Valentín, carnaval, Pascua, Halloween, Navidad y su cumpleaños, cada una con un regalo. Hay dos gorros nuevos.
-- Nexty avisa si queda poca batería o poco espacio, si se va Internet o si es muy tarde. Se quita en sus ajustes.
-- Corregido: si la lista de paquetes se descargaba mal, el sistema dejaba de encontrar actualizaciones. Ahora la baja de nuevo.
-- El aviso «Sistema actualizado» se va solo a los 20 segundos.
 
 ## Cómo contribuir
 

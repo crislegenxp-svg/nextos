@@ -1,5 +1,13 @@
 # Cambios
 
+## 1.12 (2027-01-01)
+
+- Programas de Windows: se instalan los que vienen en el formato de la Microsoft Store (.msix, .msixbundle, .appx), que Wine no sabe instalar. También los .exe que solo descargan uno de esos paquetes, como el de Claude: antes acababan con «MSIX signature is not valid». NextOS comprueba la firma, lo instala y lo pone en el menú. Los que no están firmados por alguien conocido, o están cambiados, no se instalan. Las aplicaciones hechas solo para la Store siguen sin funcionar.
+- Corregido: muchos instaladores (como el de Antigravity) decían que su programa ya estaba abierto y no seguían.
+- Programas de Windows: al iniciar sesión con el navegador, este sabe volver al programa.
+- Corregido: algunos programas de Windows dejaban dos iconos en el escritorio.
+- Escritorio Windows 11, «Copiar la interfaz de mi Windows…»: ahora copia también la barra de tareas (su posición, los botones y lo anclado), el color y el modo claro u oscuro. Al acabar dice qué ha copiado y qué programas anclados no tienes aquí. Lo anclado en Inicio no se puede leer. Se deshace con un botón.
+
 ## 1.11 (2027-01-01)
 
 - Actualizar sin reiniciar: las actualizaciones se instalan mientras usas el ordenador. La barra, el menú y las aplicaciones nuevas aparecen al momento. Lo que usa la base del sistema (el kernel, los controladores, las bibliotecas principales) queda preparado y entra solo la próxima vez que enciendas. Nadie te obliga a reiniciar, y si quieres hacerlo ya, hay un botón. Para llegar a esta versión todavía hace falta un último reinicio.
