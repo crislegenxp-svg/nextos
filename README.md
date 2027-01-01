@@ -40,11 +40,11 @@ Lo hacen Criscode, Cris01 (CrislegenX) y VirtualVentures. No envía datos de uso
 - **Comprobar mi PC:** mira qué funciona en tu equipo, lo explica con palabras normales y arregla lo que puede con un botón.
 - **Aplicaciones propias:** Tienda, Archivos, Terminal, Música, Capturas, Administrador de tareas, Cursores y Actualizaciones.
 - **Una sola tienda** para los programas de Flathub, Fedora y Arch. Los de Arch van en un contenedor, sin tocar el sistema.
-- **Programas de Windows:** abre un .exe o .msi con doble clic. Funciona con Wine, sin máquina virtual, y se instala con un botón. No todos funcionan.
+- **Programas de Windows:** abre un .exe o .msi con doble clic. Funciona con Wine, sin máquina virtual, y se instala con un botón. Cada programa sale en el menú con su icono, como los demás. No todos funcionan.
 - **Juegos de Windows** con Steam y Proton, que ya queda activado. No todos funcionan, sobre todo los que llevan antitrampas.
 - **Ultra Performance:** un botón que da prioridad al juego y lo deja todo como estaba al apagarlo.
 - **Tres escritorios** para elegir, con los mismos archivos.
-- **Actualizaciones firmadas**, con el kernel anterior siempre a mano por si algo falla.
+- **Actualizaciones firmadas y sin reiniciar**, con el kernel anterior siempre a mano por si algo falla.
 - En español y en inglés.
 
 | Tienda | Ajustes |
@@ -118,7 +118,7 @@ Sin aceleración gráfica, el escritorio va más lento que en un ordenador.
 
 ## Actualización
 
-Las versiones nuevas llegan solas: sale un aviso, se descargan mientras trabajas y se instalan al reiniciar. **No hace falta volver a descargar la ISO.** También puedes buscarlas en «Actualizaciones de NextOS» o con:
+Las versiones nuevas llegan solas: sale un aviso, se descargan y se instalan mientras trabajas, sin reiniciar. Lo que usa la base del sistema, como el kernel, entra solo la próxima vez que enciendas. **No hace falta volver a descargar la ISO.** También puedes buscarlas en «Actualizaciones de NextOS» o con:
 
 ```bash
 sudo dnf upgrade
@@ -144,6 +144,7 @@ Un perro robot que vive en el escritorio. Es opcional: se instala desde la Tiend
 - Le pones nombre, le das de comer, lo bañas, juegas con él y lo sacas de paseo en 3D por el barrio, con gente que saluda y tiendas en las que se entra a comprar comida.
 - Si quieres, en los paseos y en la tienda de muebles ves a otras personas con sus perros, y con un código visitáis vuestras casas. Se habla solo con frases y gestos ya escritos, os podéis regalar comida y monedas del juego, y se puede bloquear y reportar. El servidor es gratuito y nuevo: si falla, sales en solitario.
 - Tiene una casa que se decora, se amplía y se recorre en primera persona, con más de cien muebles y aparatos, minijuegos y cocina.
+- Aprende trucos, se hace fotos contigo y se tumba a tu lado en silencio mientras estudias.
 - Todo se paga con monedas del juego. No hay compras con dinero de verdad.
 - Puede charlar contigo con un modelo que funciona en tu ordenador, si decides descargarlo.
 
@@ -170,6 +171,23 @@ Esto **todavía no está disponible**:
 
 Todo está en [CHANGELOG.md](CHANGELOG.md). Lo último:
 
+### 1.11 (2027-01-01)
+
+- Actualizar sin reiniciar: las actualizaciones se instalan mientras usas el ordenador. La barra, el menú y las aplicaciones nuevas aparecen al momento. Lo que usa la base del sistema (el kernel, los controladores, las bibliotecas principales) queda preparado y entra solo la próxima vez que enciendas. Nadie te obliga a reiniciar, y si quieres hacerlo ya, hay un botón. Para llegar a esta versión todavía hace falta un último reinicio.
+- Programas de Windows, mucho más naturales: cada .exe y .msi sale en Archivos con su propio icono, y antes de abrirlo ves cómo se llama y de quién dice ser. Las ventanas son planas, con letra suave y del tamaño de tu pantalla, y la primera vez tarda casi la mitad.
+- Programas de Windows: cuando termina un instalador, un aviso te deja abrir el programa. Para quitar uno hay una lista. Si cancelas una instalación, ya no dice que ha fallado.
+- Escritorio Windows 11: con el botón derecho en una aplicación de Inicio, y también en la búsqueda, puedes anclarla a la barra de tareas o desinstalarla.
+- Escritorios Windows 10 y 11: el botón derecho sobre Inicio abre el menú de siempre, con el Administrador de tareas, la Configuración, Apagar y demás.
+- Tienda, en Windows 11: la biblioteca tiene un botón «Desinstalar», que pregunta antes.
+- Escritorios Windows 10 y 11: las ventanas que preguntan por un .exe tienen los colores y la letra de ese escritorio, en claro y en oscuro.
+- Corregido: en los escritorios Windows 10 y 11 no salían los avisos de los programas; solo quedaban guardados en la campana. Ahora aparecen abajo a la derecha.
+- Corregido: en las instalaciones nuevas la hora no se ponía sola. Ahora se ajusta por internet.
+- Corregido: si Configuración ya estaba abierta y pedías otra página, no cambiaba. Y un programa de Windows recién quitado podía seguir en el menú.
+- Nexty 2.7, trucos: enséñale ocho, desde sentarse hasta dar una voltereta. Cuanto más te quiere, más caso te hace. Los que ya sabe se los puedes pedir charlando: «dame la pata».
+- Nexty 2.7, concentración: eliges 15, 25 o 50 minutos para estudiar o trabajar, y Nexty se tumba a tu lado sin molestar. Al acabar avisa y os lleváis monedas.
+- Nexty 2.7, fotos: el botón de la cámara guarda una foto de su casa en Imágenes, con su nombre y la fecha.
+- Nexty tiene tres misiones nuevas y cinco medallas más.
+
 ### 1.10 (2027-01-01)
 
 - «Programas de Windows», aplicación nueva: instala y abre archivos .exe y .msi con doble clic. Usa Wine, que traduce el programa al vuelo, sin máquina virtual. Se instala con un botón (descarga unos 480 MB y ocupa unos 3 GB). No funcionan todos: fallan los que llevan antitrampas, los controladores y los Office y Adobe recientes.
@@ -181,15 +199,6 @@ Todo está en [CHANGELOG.md](CHANGELOG.md). Lo último:
 - Nexty avisa si queda poca batería o poco espacio, si se va Internet o si es muy tarde. Se quita en sus ajustes.
 - Corregido: si la lista de paquetes se descargaba mal, el sistema dejaba de encontrar actualizaciones. Ahora la baja de nuevo.
 - El aviso «Sistema actualizado» se va solo a los 20 segundos.
-
-### 1.9 (2026-12-31)
-
-- «Comprobar mi PC», aplicación nueva: mira la gráfica, la pantalla, el wifi, internet, el Bluetooth, el sonido, la suspensión, el disco, la batería, la temperatura y más. Lo explica con palabras normales, y lo que puede lo arregla con un botón.
-- Crea un informe para pedir ayuda. No lleva tu nombre, tu red ni tus archivos, y no se envía a nadie: lo lees y lo pasas tú.
-- Secure Boot: si tu placa lo tiene activado, el equipo ya no se queda parado en el menú de arranque. Desde «Comprobar mi PC» puedes hacer que acepte el kernel de NextOS sin apagarlo. El controlador de NVIDIA sigue necesitando que esté apagado.
-- La ISO también arranca con Secure Boot activado, y ocupa menos.
-- Si un kernel no se puede cargar, el equipo prueba solo con el siguiente.
-- Corregido: las aplicaciones de los escritorios Windows 10 y 11, como Calculadora o Paint, salían en el menú del escritorio de NextOS.
 
 ## Cómo contribuir
 

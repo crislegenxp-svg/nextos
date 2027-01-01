@@ -1,5 +1,22 @@
 # Cambios
 
+## 1.11 (2027-01-01)
+
+- Actualizar sin reiniciar: las actualizaciones se instalan mientras usas el ordenador. La barra, el menú y las aplicaciones nuevas aparecen al momento. Lo que usa la base del sistema (el kernel, los controladores, las bibliotecas principales) queda preparado y entra solo la próxima vez que enciendas. Nadie te obliga a reiniciar, y si quieres hacerlo ya, hay un botón. Para llegar a esta versión todavía hace falta un último reinicio.
+- Programas de Windows, mucho más naturales: cada .exe y .msi sale en Archivos con su propio icono, y antes de abrirlo ves cómo se llama y de quién dice ser. Las ventanas son planas, con letra suave y del tamaño de tu pantalla, y la primera vez tarda casi la mitad.
+- Programas de Windows: cuando termina un instalador, un aviso te deja abrir el programa. Para quitar uno hay una lista. Si cancelas una instalación, ya no dice que ha fallado.
+- Escritorio Windows 11: con el botón derecho en una aplicación de Inicio, y también en la búsqueda, puedes anclarla a la barra de tareas o desinstalarla.
+- Escritorios Windows 10 y 11: el botón derecho sobre Inicio abre el menú de siempre, con el Administrador de tareas, la Configuración, Apagar y demás.
+- Tienda, en Windows 11: la biblioteca tiene un botón «Desinstalar», que pregunta antes.
+- Escritorios Windows 10 y 11: las ventanas que preguntan por un .exe tienen los colores y la letra de ese escritorio, en claro y en oscuro.
+- Corregido: en los escritorios Windows 10 y 11 no salían los avisos de los programas; solo quedaban guardados en la campana. Ahora aparecen abajo a la derecha.
+- Corregido: en las instalaciones nuevas la hora no se ponía sola. Ahora se ajusta por internet.
+- Corregido: si Configuración ya estaba abierta y pedías otra página, no cambiaba. Y un programa de Windows recién quitado podía seguir en el menú.
+- Nexty 2.7, trucos: enséñale ocho, desde sentarse hasta dar una voltereta. Cuanto más te quiere, más caso te hace. Los que ya sabe se los puedes pedir charlando: «dame la pata».
+- Nexty 2.7, concentración: eliges 15, 25 o 50 minutos para estudiar o trabajar, y Nexty se tumba a tu lado sin molestar. Al acabar avisa y os lleváis monedas.
+- Nexty 2.7, fotos: el botón de la cámara guarda una foto de su casa en Imágenes, con su nombre y la fecha.
+- Nexty tiene tres misiones nuevas y cinco medallas más.
+
 ## 1.10 (2027-01-01)
 
 - «Programas de Windows», aplicación nueva: instala y abre archivos .exe y .msi con doble clic. Usa Wine, que traduce el programa al vuelo, sin máquina virtual. Se instala con un botón (descarga unos 480 MB y ocupa unos 3 GB). No funcionan todos: fallan los que llevan antitrampas, los controladores y los Office y Adobe recientes.

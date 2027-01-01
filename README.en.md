@@ -50,7 +50,7 @@ In a virtual machine: UEFI, 4 GB of memory, an empty 40 GB disk and the ISO as t
 
 ## Updates
 
-New versions arrive by themselves and are installed when you restart, or run `sudo dnf upgrade`. You never need the ISO again. The previous kernel stays in the boot menu.
+New versions arrive by themselves and are installed while you work, without a restart. What the base of the system uses, like the kernel, goes in the next time you switch on. You can also run `sudo dnf upgrade`. You never need the ISO again. The previous kernel stays in the boot menu.
 
 ## Desktops
 
@@ -58,7 +58,7 @@ Settings > Desktops switches between the NextOS one, which comes installed, and 
 
 ## Nexty
 
-An optional robot dog for your desktop, from the store: feed it, play with it, decorate its house and take it for walks in 3D. It only uses coins of the game, never real money. Its house grows, and you can walk through it in first person. On the walks there are people who greet you, shops you can walk into to buy food and, if you want, other people with their dogs, whose houses you can visit with a code: only written phrases and gestures, gifts of food and game coins, and block and report. That server is free and new; if it fails, you walk alone.
+An optional robot dog for your desktop, from the store: feed it, play with it, decorate its house and take it for walks in 3D. It learns tricks, poses for photos and lies quietly by your side while you study. It only uses coins of the game, never real money. Its house grows, and you can walk through it in first person. On the walks there are people who greet you, shops you can walk into to buy food and, if you want, other people with their dogs, whose houses you can visit with a code: only written phrases and gestures, gifts of food and game coins, and block and report. That server is free and new; if it fails, you walk alone.
 
 ![A walk with Nexty](images/nexty-paseo.png)
 
