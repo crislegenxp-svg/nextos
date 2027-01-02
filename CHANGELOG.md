@@ -1,5 +1,11 @@
 # Cambios
 
+## 1.13 (2027-01-02)
+
+- Corregido: los programas de Windows hechos como Antigravity, Claude o Discord se veían cortados y descolocados al cambiar de tamaño, o en blanco. Ahora dibujan con la tarjeta gráfica.
+- Corregido: en el Administrador de tareas, finalizar un programa de Windows o Steam en el escritorio de NextOS cerraba a la vez todos los programas de ese tipo, y los de Windows se quedaban abiertos sin ventana.
+- Escritorio de NextOS: la ventanita con los iconos de los programas de Windows sale en una esquina y ya no quita el teclado.
+
 ## 1.12 (2027-01-01)
 
 - Programas de Windows: se instalan los que vienen en el formato de la Microsoft Store (.msix, .msixbundle, .appx), que Wine no sabe instalar. También los .exe que solo descargan uno de esos paquetes, como el de Claude: antes acababan con «MSIX signature is not valid». NextOS comprueba la firma, lo instala y lo pone en el menú. Los que no están firmados por alguien conocido, o están cambiados, no se instalan. Las aplicaciones hechas solo para la Store siguen sin funcionar.
