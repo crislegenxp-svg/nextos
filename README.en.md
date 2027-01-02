@@ -80,7 +80,7 @@ Open an [issue](../../issues) with what you did, what you expected and what happ
 
 ## Licence
 
-The parts written for NextOS are MIT. Fedora packages keep their own licences; the kernel is GPL-2.0, [Serpantinum](https://github.com/ilyamiro/serpantinum) (modified) AGPL-3.0-or-later, [Niri](https://github.com/niri-wm/niri) (modified) GPL-3.0-or-later, [Quickshell](https://quickshell.org) (modified) LGPL-3.0 and [Matugen](https://github.com/InioX/matugen) GPL-2.0.
+The parts written for NextOS are MIT. Fedora packages keep their own licences; the kernel is GPL-2.0, [Serpantinum](https://github.com/ilyamiro/serpantinum) (modified) AGPL-3.0-or-later, [Niri](https://github.com/niri-wm/niri) (modified) GPL-3.0-or-later, [Quickshell](https://quickshell.org) (modified) LGPL-3.0, [xwayland-satellite](https://github.com/Supreeeme/xwayland-satellite) (modified) MPL-2.0 and [Matugen](https://github.com/InioX/matugen) GPL-2.0.
 
 **Source code** of the kernel and of every package built for NextOS, the list of Fedora sources and all the licences are in [nextos-sources](https://github.com/crislegenxp-svg/nextos-sources/releases), under the same version number. If something is missing, open an issue and we will give it to you.
 

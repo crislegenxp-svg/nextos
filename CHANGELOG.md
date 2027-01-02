@@ -1,5 +1,10 @@
 # Cambios
 
+## 1.14 (2027-01-02)
+
+- Corregido: los programas de Windows que se abren tan grandes como la pantalla se quedaban con parte de la ventana en negro al cambiar de tamaño. Si actualizas, se nota la próxima vez que enciendas el ordenador.
+- Programas de Windows: al abrir el instalador de Roblox, que se instala pero no llega a funcionar porque su antitrampas no admite Wine, NextOS lo dice antes y te lleva en la Tienda a Sober, un programa gratuito que abre Roblox en Linux. No lo hacen ni Roblox ni NextOS.
+
 ## 1.13 (2027-01-02)
 
 - Corregido: los programas de Windows hechos como Antigravity, Claude o Discord se veían cortados y descolocados al cambiar de tamaño, o en blanco. Ahora dibujan con la tarjeta gráfica.

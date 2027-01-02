@@ -171,19 +171,16 @@ Esto **todavía no está disponible**:
 
 Todo está en [CHANGELOG.md](CHANGELOG.md). Lo último:
 
+### 1.14 (2027-01-02)
+
+- Corregido: los programas de Windows que se abren tan grandes como la pantalla se quedaban con parte de la ventana en negro al cambiar de tamaño. Si actualizas, se nota la próxima vez que enciendas el ordenador.
+- Programas de Windows: al abrir el instalador de Roblox, que se instala pero no llega a funcionar porque su antitrampas no admite Wine, NextOS lo dice antes y te lleva en la Tienda a Sober, un programa gratuito que abre Roblox en Linux. No lo hacen ni Roblox ni NextOS.
+
 ### 1.13 (2027-01-02)
 
 - Corregido: los programas de Windows hechos como Antigravity, Claude o Discord se veían cortados y descolocados al cambiar de tamaño, o en blanco. Ahora dibujan con la tarjeta gráfica.
 - Corregido: en el Administrador de tareas, finalizar un programa de Windows o Steam en el escritorio de NextOS cerraba a la vez todos los programas de ese tipo, y los de Windows se quedaban abiertos sin ventana.
 - Escritorio de NextOS: la ventanita con los iconos de los programas de Windows sale en una esquina y ya no quita el teclado.
-
-### 1.12 (2027-01-01)
-
-- Programas de Windows: se instalan los que vienen en el formato de la Microsoft Store (.msix, .msixbundle, .appx), que Wine no sabe instalar. También los .exe que solo descargan uno de esos paquetes, como el de Claude: antes acababan con «MSIX signature is not valid». NextOS comprueba la firma, lo instala y lo pone en el menú. Los que no están firmados por alguien conocido, o están cambiados, no se instalan. Las aplicaciones hechas solo para la Store siguen sin funcionar.
-- Corregido: muchos instaladores (como el de Antigravity) decían que su programa ya estaba abierto y no seguían.
-- Programas de Windows: al iniciar sesión con el navegador, este sabe volver al programa.
-- Corregido: algunos programas de Windows dejaban dos iconos en el escritorio.
-- Escritorio Windows 11, «Copiar la interfaz de mi Windows…»: ahora copia también la barra de tareas (su posición, los botones y lo anclado), el color y el modo claro u oscuro. Al acabar dice qué ha copiado y qué programas anclados no tienes aquí. Lo anclado en Inicio no se puede leer. Se deshace con un botón.
 
 ## Cómo contribuir
 
@@ -204,6 +201,7 @@ Lo escrito para NextOS lleva licencia MIT. Lo demás conserva la suya:
 | [Serpantinum](https://github.com/ilyamiro/serpantinum), modificado | AGPL-3.0 o posterior |
 | [Niri](https://github.com/niri-wm/niri), modificado | GPL-3.0 o posterior |
 | [Quickshell](https://quickshell.org), modificado | LGPL-3.0 |
+| [xwayland-satellite](https://github.com/Supreeeme/xwayland-satellite), modificado | MPL-2.0 |
 | [Matugen](https://github.com/InioX/matugen) | GPL-2.0 |
 
 **Código fuente:** el del kernel y el de cada paquete hecho para NextOS está en [nextos-sources](https://github.com/crislegenxp-svg/nextos-sources/releases), en la versión del mismo número. Allí también está la lista de los paquetes de Fedora con la dirección de su código, y todas las licencias. Si falta algo, abre un aviso y te lo damos.
